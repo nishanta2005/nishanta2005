@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nishanta</h1>
 <h3 align="center">A beginner developer passionate about learning and growing</h3>
-<p align="left"> <img src="https://komarev.com/ghpv/?username=nishanta2005&label=Profile%20views&color=0e75b6&style=flat" alt="nishanta2005" /> </p>
-
 ### 👨‍💻 About Me
 - 🌱 I'm currently learning and exploring programming
 - 💬 Ask me about **C programming**
