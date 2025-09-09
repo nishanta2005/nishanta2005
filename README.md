@@ -5,7 +5,7 @@
 ### 👨‍💻 About Me
 - 🌱 I'm currently learning and exploring programming
 - 💬 Ask me about **C programming**
-- 📫 How to reach me: [Your preferred contact method]
+- 📫 How to reach me: mail- nishanta2005@gmail.com
 
 ### 📊 GitHub Stats:
 <p align="center">
